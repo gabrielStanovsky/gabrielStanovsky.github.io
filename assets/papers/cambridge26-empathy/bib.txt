@@ -1,0 +1,11 @@
+@incollection{goldstein2026models,
+  title = {Models Match or Surpass Objective Human Performance on Various Tasks},
+  author = {Ariel Goldstein and Gabriel Stanovsky},
+  booktitle = {Empathy and Artificial Intelligence},
+  editor = {Anat Perry and C. Daryl Cameron},
+  publisher = {Cambridge University Press},
+  year = {2026},
+  chapter = {4},
+  pages = {40--49},
+  url = {https://www.cambridge.org/core/books/empathy-and-artificial-intelligence/323926C7E2EE479DF5E88BE1263CDAC4}
+}

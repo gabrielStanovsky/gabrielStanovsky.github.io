@@ -53,7 +53,7 @@ author_profile: false
       {% assign active_year = talk.year %}
       {% endif %}
 
-      <article class="talk-item">
+      <article class="talk-item"{% if talk.added %} data-old-added="{{ talk.added }}"{% endif %}>
         <div class="talk-item__body">
           <h3>
             {% unless talk.pdf == 'NONE' %}

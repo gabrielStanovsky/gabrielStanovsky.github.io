@@ -1,16 +1,20 @@
 - name: Adi Gabay
   website: https://adigabay84.github.io/
   photo: adi_gabay_cropped.jpeg
+  added: 2026-06-19
   info: Epistemic and logical reasoning in LLMs.<br/> Coadvised with <a href="https://sites.google.com/view/liatpeterfreund/" target="_blank">Liat Peterfreund</a>.
  
 - name: Hoshen Lugasi
   photo: hoshen_cropped.jpg
+  added: 2025-11-06
   info: Timing and social intelligence in LLM agents.
 
 - name: Ido Oron
   photo: ido_oron.jpeg
+  added: 2026-06-25
   info: Musical Zeitgeist detection in LLM embeddings. <br/> Coadvised with <a href="https://en.musicology.huji.ac.il/people/yoel-greenberg" target="_blank">Yoel Greenberg</a>.
 
 - name: Shahar Spencer
   photo: shahar_spencer_cropped.jpg
+  added: 2025-09-09
   info: Explainable AI for Ancient Language Processing. <br/> Coadvised with <a href="https://www.openu.ac.il/en/dhsshub/staff/pages/shai_gordin.aspx" target="_blank">Shai Gordin</a>.

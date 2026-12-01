@@ -69,7 +69,7 @@ author_profile: false
       {% assign active_year = this_year %}
       {% endif %}
 
-          <article class="pub-item" data-year="{{ this_year }}" data-search="{{ post.title | strip_html | escape }} {{ post.authors | strip_html | escape }} {{ post.venue | strip_html | escape }} {{ this_year }}">
+          <article class="pub-item" data-year="{{ this_year }}" data-old-added="{{ post.added | default: post.date | date: '%Y-%m-%d' }}" data-search="{{ post.title | strip_html | escape }} {{ post.authors | strip_html | escape }} {{ post.venue | strip_html | escape }} {{ this_year }}">
             <div class="pub-item__body">
               <h3 class="pub-item__title">
                 {% unless post.pdf == 'NONE' %}

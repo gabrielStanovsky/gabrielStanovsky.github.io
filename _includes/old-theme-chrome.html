@@ -177,6 +177,48 @@
       document.body.insertBefore(banner, document.body.firstChild);
     }
 
+    // Mark items added within the last month with a 1996 blinking NEW! badge
+    function isAddedWithinLastMonth(raw, now) {
+      if (!raw) return false;
+      var value = String(raw).trim();
+      if (!value) return false;
+      var targetYear = now.getFullYear();
+      var targetMonth = now.getMonth() - 1;
+      var lastDayOfTargetMonth = new Date(targetYear, targetMonth + 1, 0).getDate();
+      var cutoff = new Date(targetYear, targetMonth, Math.min(now.getDate(), lastDayOfTargetMonth));
+
+      var isoMatch = value.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+      if (isoMatch) {
+        var itemDate = new Date(
+          parseInt(isoMatch[1], 10),
+          parseInt(isoMatch[2], 10) - 1,
+          parseInt(isoMatch[3], 10)
+        );
+        return !isNaN(itemDate.getTime()) && itemDate >= cutoff;
+      }
+
+      var ymMatch = value.match(/^(\d{4})-(\d{2})$/);
+      if (ymMatch) {
+        var endOfMonth = new Date(parseInt(ymMatch[1], 10), parseInt(ymMatch[2], 10), 0);
+        return !isNaN(endOfMonth.getTime()) && endOfMonth >= cutoff;
+      }
+
+      return false;
+    }
+
+    function markOldNewItems() {
+      var now = new Date();
+      document.querySelectorAll("[data-old-added]").forEach(function (node) {
+        if (isAddedWithinLastMonth(node.getAttribute("data-old-added"), now)) {
+          node.setAttribute("data-old-is-new", "true");
+        } else {
+          node.removeAttribute("data-old-is-new");
+        }
+      });
+    }
+
+    markOldNewItems();
+
     if (urlNode) {
       var path = window.location.pathname || "/";
       var retroMap = [

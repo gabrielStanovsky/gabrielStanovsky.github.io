@@ -657,7 +657,7 @@ html[data-slab-theme="old"] .slab-intro-callout p.slab-intro-callout__text {
   font-weight: 700;
 }
 
-html[data-slab-theme="old"] .slab-intro-callout p.slab-intro-callout__text::before {
+html[data-slab-theme="old"] .slab-intro-callout[data-old-is-new="true"] p.slab-intro-callout__text::before {
   display: inline-block;
   width: 38px;
   height: 16px;
@@ -818,7 +818,7 @@ html[data-slab-theme="old"] .slab-summary-page .slab-mobile-list article::before
   content: "";
 }
 
-html[data-slab-theme="old"] #mobile-publications article:first-child h3::after {
+html[data-slab-theme="old"] .slab-summary-page .slab-mobile-overview article[data-old-is-new="true"] h3::after {
   display: inline-block;
   width: 34px;
   height: 14px;
@@ -960,6 +960,16 @@ html[data-slab-theme="old"] .group-member {
 
 html[data-slab-theme="old"] .group-member:nth-child(even) {
   background: #f4f4ea;
+}
+
+html[data-slab-theme="old"] .group-member[data-old-is-new="true"] h4::after {
+  display: inline-block;
+  width: 34px;
+  height: 14px;
+  margin-left: 7px;
+  vertical-align: -1px;
+  background: url("/assets/old/new-blink.svg") center / contain no-repeat;
+  content: "";
 }
 
 html[data-slab-theme="old"] .group-alumni-list {
@@ -1107,7 +1117,7 @@ html[data-slab-theme="old"] .pub-item::before {
   content: "";
 }
 
-html[data-slab-theme="old"] .pub-year:first-of-type .pub-item:first-of-type .pub-item__title::after {
+html[data-slab-theme="old"] .pub-item[data-old-is-new="true"] .pub-item__title::after {
   display: inline-block;
   width: 34px;
   height: 14px;
@@ -1230,6 +1240,17 @@ html[data-slab-theme="old"] .teaching-course__details summary {
   cursor: pointer;
 }
 
+html[data-slab-theme="old"] .teaching-course[data-old-is-new="true"] .teaching-course__details summary::before {
+  display: inline-block;
+  width: 34px;
+  height: 14px;
+  margin-right: 7px;
+  vertical-align: -1px;
+  background: url("/assets/old/new-blink.svg") center / contain no-repeat;
+  text-decoration: none;
+  content: "";
+}
+
 html[data-slab-theme="old"] .talks-scroll {
   background: transparent;
 }
@@ -1270,6 +1291,16 @@ html[data-slab-theme="old"] .talk-item::before {
   width: 12px;
   height: 12px;
   background: url("/assets/old/bullet-orb.svg") center / contain no-repeat;
+  content: "";
+}
+
+html[data-slab-theme="old"] .talk-item[data-old-is-new="true"] h3::after {
+  display: inline-block;
+  width: 34px;
+  height: 14px;
+  margin-left: 7px;
+  vertical-align: -1px;
+  background: url("/assets/old/new-blink.svg") center / contain no-repeat;
   content: "";
 }
 

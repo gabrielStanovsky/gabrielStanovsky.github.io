@@ -1,0 +1,10 @@
+@article{lior2026extending,
+  title = {Extending Item Response Theory for Efficient and Meaningful Multilingual Evaluation},
+  author = {Gili Lior and Tzviel Frostig and Gabriel Stanovsky and Matan Eyal},
+  journal = {Transactions of the Association for Computational Linguistics},
+  volume = {14},
+  pages = {2908--2931},
+  year = {2026},
+  doi = {10.1162/TACL.a.831},
+  url = {https://direct.mit.edu/tacl/article/doi/10.1162/TACL.a.831/140015/Extending-Item-Response-Theory-for-Efficient-and}
+}

@@ -1,15 +1,18 @@
 - name: Eliya Habba
   website: https://eliyahabba.github.io/
   photo: eliya_habba_cropped.jpg
+  added: 2024-08-02
   info: NLP in legal domain. <br/> Coadvised with <a href="https://renanakeydar.huji.ac.il"  target="_blank">Renana Keydar</a>.
 
 
 - name: Itay Itzhak
   website: https://itay1itzhak.github.io/
   photo: itay_cropped.jpg
+  added: 2023-01-02
   info: Language models interpretability, biases and evaluation. <br/> Coadvised with <a href="https://www.cs.technion.ac.il/~belinkov/"  target="_blank">Yonatan Belinkov</a>.   
 
 - name: Gili Lior
   website: https://gililior.github.io/
   photo: gili_lior.png
+  added: 2022-10-28
   info: Exploring aspects at the intersection of human cognition and natural language processing.

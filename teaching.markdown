@@ -57,7 +57,7 @@ author_profile: false
 
       <div class="teaching-course-list">
         {% for course in ongoing_courses %}
-        <article class="teaching-course">
+        <article class="teaching-course"{% if course.added %} data-old-added="{{ course.added }}"{% endif %}>
           <div class="teaching-course__time">{{ course.time }}</div>
           <div class="teaching-course__body">
             <details class="teaching-course__details">
@@ -87,7 +87,7 @@ author_profile: false
 
       <div class="teaching-course-list">
         {% for course in seminars %}
-        <article class="teaching-course">
+        <article class="teaching-course"{% if course.added %} data-old-added="{{ course.added }}"{% endif %}>
           <div class="teaching-course__time">{{ course.time }}</div>
           <div class="teaching-course__body">
             <details class="teaching-course__details">

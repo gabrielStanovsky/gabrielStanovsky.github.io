@@ -69,7 +69,7 @@ sitemap: false
         <h3 id="group-phd-title">Ph.D.</h3>
         <div class="group-member-list">
           {% for member in site.data.phd_students %}
-          <article class="group-member">
+          <article class="group-member"{% if member.added %} data-old-added="{{ member.added }}"{% endif %}>
             <img src="/images/teampic/{{ member.photo }}" alt="{{ member.name | strip_html }}">
             <div>
               <h4>
@@ -90,7 +90,7 @@ sitemap: false
         <h3 id="group-msc-title">M.Sc.</h3>
         <div class="group-member-list">
           {% for member in site.data.msc_students %}
-          <article class="group-member">
+          <article class="group-member"{% if member.added %} data-old-added="{{ member.added }}"{% endif %}>
             <img src="/images/teampic/{{ member.photo }}" alt="{{ member.name | strip_html }}">
             <div>
               <h4>

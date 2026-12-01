@@ -63,7 +63,7 @@ title: "Gabriel Stanovsky"
       </div>
     </div>
 
-<aside class="slab-intro-callout" aria-label="ISCOL 2026 announcement"
+<aside class="slab-intro-callout" aria-label="ISCOL 2026 announcement" data-old-added="2026-11-10"
        style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; text-align: center;">
   <div class="slab-intro-callout__body">
     <p class="slab-intro-callout__text" style="margin: 0;">
@@ -88,7 +88,7 @@ Outside work, I’m a wannabe <a href="https://letterboxd.com/gabistanovsky/film
       <h2>People</h2>
       <div class="slab-mobile-people">
         {% for member in site.data.phd_students %}
-        <article>
+        <article{% if member.added %} data-old-added="{{ member.added }}"{% endif %}>
           <img src="/images/teampic/{{ member.photo }}" alt="{{ member.name | strip_html }}">
           <div>
             <h3>
@@ -103,7 +103,7 @@ Outside work, I’m a wannabe <a href="https://letterboxd.com/gabistanovsky/film
         </article>
         {% endfor %}
         {% for member in site.data.msc_students %}
-        <article>
+        <article{% if member.added %} data-old-added="{{ member.added }}"{% endif %}>
           <img src="/images/teampic/{{ member.photo }}" alt="{{ member.name | strip_html }}">
           <div>
             <h3>
@@ -127,7 +127,7 @@ Outside work, I’m a wannabe <a href="https://letterboxd.com/gabistanovsky/film
         {% assign paper_posts = site.posts | where_exp: "post", "post.authors" %}
         {% for post in paper_posts limit: 5 %}
         {% assign pdf_ext = post["pdf-ext"] %}
-        <article>
+        <article data-old-added="{{ post.added | default: post.date | date: '%Y-%m-%d' }}">
           <h3>
             {% if post.pdf and post.pdf != 'NONE' %}
             <a href="/assets/papers/{{ post.base }}/{{ post.pdf }}" target="_blank">{{ post.title }}</a>
@@ -148,7 +148,7 @@ Outside work, I’m a wannabe <a href="https://letterboxd.com/gabistanovsky/film
       <h2>Courses &amp; Seminars</h2>
       <div class="slab-mobile-list">
         {% for course in site.data.teaching limit: 4 %}
-        <article>
+        <article{% if course.added %} data-old-added="{{ course.added }}"{% endif %}>
           <h3>
             {% if course.slides and course.slides != 'NONE' %}
             <a href="{{ course.slides }}" target="_blank">{{ course.title }}</a>
@@ -171,7 +171,7 @@ Outside work, I’m a wannabe <a href="https://letterboxd.com/gabistanovsky/film
         {% for talk in site.data.invited_talks limit: 4 %}
         {% assign talk_pdf_ext = talk["pdf-ext"] %}
         {% assign recent_talk_appearance = talk.authors | split: "<br>" | first %}
-        <article>
+        <article{% if talk.added %} data-old-added="{{ talk.added }}"{% endif %}>
           <h3>
             {% if talk.pdf and talk.pdf != 'NONE' %}
             <a href="/assets/invited_talks/{{ talk.base }}/{{ talk.pdf }}" target="_blank">{{ talk.title }}</a>
