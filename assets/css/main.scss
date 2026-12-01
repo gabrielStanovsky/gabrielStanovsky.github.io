@@ -1049,7 +1049,8 @@ html[data-slab-theme="dark"] .slab-intro-callout::before {
 .slab-publications .slab-index__icon,
 .slab-group .slab-index__icon,
 .slab-teaching .slab-index__icon,
-.slab-talks .slab-index__icon {
+.slab-talks .slab-index__icon,
+.slab-fun .slab-index__icon {
   width: 1.65rem;
   height: 1.65rem;
   opacity: 1;
@@ -1380,7 +1381,7 @@ html[data-slab-theme="dark"] .slab-intro-callout::before {
   }
 
   .slab-index {
-    width: min(100% - 1rem, 320px);
+    width: min(100% - 1rem, 360px);
     flex-wrap: nowrap;
     justify-content: center;
     gap: clamp(0.65rem, 4vw, 1.2rem);
@@ -1579,7 +1580,8 @@ html[data-slab-theme="dark"] .slab-intro-callout::before {
 .slab-publications,
 .slab-group,
 .slab-teaching,
-.slab-talks {
+.slab-talks,
+.slab-fun {
   min-width: 0;
   width: 100%;
   margin: 0;
@@ -1598,14 +1600,16 @@ html[data-slab-theme="dark"] .slab-intro-callout::before {
 }
 
 .slab-group,
-.slab-teaching {
+.slab-teaching,
+.slab-fun {
   min-height: 100vh;
 }
 
 .slab-publications .slab-rail,
 .slab-group .slab-rail,
 .slab-teaching .slab-rail,
-.slab-talks .slab-rail {
+.slab-talks .slab-rail,
+.slab-fun .slab-rail {
   width: 100%;
   min-width: 0;
   border-bottom: 1px solid var(--slab-line);
@@ -1669,7 +1673,8 @@ body.slab-group-nav-floating.slab-group-nav-visible .slab-group .slab-rail {
 .slab-publications .slab-rail,
 .slab-group .slab-rail,
 .slab-teaching .slab-rail,
-.slab-talks .slab-rail {
+.slab-talks .slab-rail,
+.slab-fun .slab-rail {
   position: sticky;
   top: 0;
   z-index: 30;
@@ -1701,6 +1706,7 @@ html[data-slab-theme="dark"] .slab-theme-cycle {
 html[data-slab-theme="dark"] .slab-index,
 html[data-slab-theme="dark"] .slab-home > .slab-rail .slab-index a::after,
 html[data-slab-theme="dark"] .slab-talks .slab-index a::after,
+html[data-slab-theme="dark"] .slab-fun .slab-index a::after,
 html[data-slab-theme="dark"] .pub-year-chip,
 html[data-slab-theme="dark"] .pub-search input,
 html[data-slab-theme="dark"] .pub-search-toggle {
@@ -1713,7 +1719,8 @@ html[data-slab-theme="dark"] .page__content .label,
 html[data-slab-theme="dark"] .slab-mobile-more,
 html[data-slab-theme="dark"] .pub-item__links a,
 html[data-slab-theme="dark"] .teaching-course__links a,
-html[data-slab-theme="dark"] .talk-item__links a {
+html[data-slab-theme="dark"] .talk-item__links a,
+html[data-slab-theme="dark"] .fun-item__links a {
   border-color: var(--slab-line);
   background: #222624;
   color: var(--slab-ink);
@@ -1733,7 +1740,8 @@ html[data-slab-theme="dark"] .group-member,
 html[data-slab-theme="dark"] .group-alumni-list div,
 html[data-slab-theme="dark"] .teaching-course,
 html[data-slab-theme="dark"] .talk-item,
-html[data-slab-theme="dark"] .talk-year__heading {
+html[data-slab-theme="dark"] .talk-year__heading,
+html[data-slab-theme="dark"] .fun-item {
   border-bottom-color: var(--slab-line);
 }
 
@@ -1749,7 +1757,9 @@ html[data-slab-theme="dark"] .pub-item__links a:focus,
 html[data-slab-theme="dark"] .teaching-course__links a:hover,
 html[data-slab-theme="dark"] .teaching-course__links a:focus,
 html[data-slab-theme="dark"] .talk-item__links a:hover,
-html[data-slab-theme="dark"] .talk-item__links a:focus {
+html[data-slab-theme="dark"] .talk-item__links a:focus,
+html[data-slab-theme="dark"] .fun-item__links a:hover,
+html[data-slab-theme="dark"] .fun-item__links a:focus {
   border-color: var(--slab-clay);
 }
 
@@ -1771,7 +1781,8 @@ html[data-slab-theme="dark"] .slab-home > .slab-rail,
 html[data-slab-theme="dark"] .slab-publications .slab-rail,
 html[data-slab-theme="dark"] .slab-group .slab-rail,
 html[data-slab-theme="dark"] .slab-teaching .slab-rail,
-html[data-slab-theme="dark"] .slab-talks .slab-rail {
+html[data-slab-theme="dark"] .slab-talks .slab-rail,
+html[data-slab-theme="dark"] .slab-fun .slab-rail {
   border-color: var(--slab-line);
   background: var(--slab-topo-bg);
   isolation: isolate;
@@ -1781,7 +1792,8 @@ html[data-slab-theme="dark"] .slab-home > .slab-rail::before,
 html[data-slab-theme="dark"] .slab-publications .slab-rail::before,
 html[data-slab-theme="dark"] .slab-group .slab-rail::before,
 html[data-slab-theme="dark"] .slab-teaching .slab-rail::before,
-html[data-slab-theme="dark"] .slab-talks .slab-rail::before {
+html[data-slab-theme="dark"] .slab-talks .slab-rail::before,
+html[data-slab-theme="dark"] .slab-fun .slab-rail::before {
   position: absolute;
   inset: 0;
   z-index: 0;
@@ -1797,7 +1809,8 @@ html[data-slab-theme="dark"] .slab-home > .slab-rail .slab-index,
 html[data-slab-theme="dark"] .slab-publications .slab-rail .slab-index,
 html[data-slab-theme="dark"] .slab-group .slab-rail .slab-index,
 html[data-slab-theme="dark"] .slab-teaching .slab-rail .slab-index,
-html[data-slab-theme="dark"] .slab-talks .slab-rail .slab-index {
+html[data-slab-theme="dark"] .slab-talks .slab-rail .slab-index,
+html[data-slab-theme="dark"] .slab-fun .slab-rail .slab-index {
   position: relative;
   z-index: 1;
   background: transparent;
@@ -1821,7 +1834,8 @@ body.slab-talks-nav-hidden .slab-talks .slab-rail {
 .slab-publications .slab-index,
 .slab-group .slab-index,
 .slab-teaching .slab-index,
-.slab-talks .slab-index {
+.slab-talks .slab-index,
+.slab-fun .slab-index {
   width: min(100%, 1120px);
   margin: 0 auto;
   padding: 0.55rem 0.75rem;
@@ -1839,7 +1853,8 @@ body.slab-talks-nav-hidden .slab-talks .slab-rail {
 .slab-publications .slab-index a,
 .slab-group .slab-index a,
 .slab-teaching .slab-index a,
-.slab-talks .slab-index a {
+.slab-talks .slab-index a,
+.slab-fun .slab-index a {
   position: relative;
   display: inline-flex;
   align-items: center;
@@ -1859,7 +1874,10 @@ body.slab-talks-nav-hidden .slab-talks .slab-rail {
 .slab-teaching .slab-index a:active,
 .slab-talks .slab-index a:hover,
 .slab-talks .slab-index a:focus,
-.slab-talks .slab-index a:active {
+.slab-talks .slab-index a:active,
+.slab-fun .slab-index a:hover,
+.slab-fun .slab-index a:focus,
+.slab-fun .slab-index a:active {
   background: transparent;
   color: var(--slab-clay);
 }
@@ -1867,7 +1885,8 @@ body.slab-talks-nav-hidden .slab-talks .slab-rail {
 .slab-publications .slab-index a::after,
 .slab-group .slab-index a::after,
 .slab-teaching .slab-index a::after,
-.slab-talks .slab-index a::after {
+.slab-talks .slab-index a::after,
+.slab-fun .slab-index a::after {
   position: absolute;
   top: calc(100% + 0.38rem);
   left: 50%;
@@ -1897,7 +1916,9 @@ body.slab-talks-nav-hidden .slab-talks .slab-rail {
 .slab-teaching .slab-index a:hover::after,
 .slab-teaching .slab-index a:focus::after,
 .slab-talks .slab-index a:hover::after,
-.slab-talks .slab-index a:focus::after {
+.slab-talks .slab-index a:focus::after,
+.slab-fun .slab-index a:hover::after,
+.slab-fun .slab-index a:focus::after {
   opacity: 1;
   transform: translate(-50%, 0);
 }
@@ -1905,7 +1926,8 @@ body.slab-talks-nav-hidden .slab-talks .slab-rail {
 .slab-publications .slab-index strong,
 .slab-group .slab-index strong,
 .slab-teaching .slab-index strong,
-.slab-talks .slab-index strong {
+.slab-talks .slab-index strong,
+.slab-fun .slab-index strong {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -2835,6 +2857,123 @@ body.slab-talks-nav-hidden .slab-talks .slab-rail {
   color: var(--slab-clay);
 }
 
+.fun-workspace {
+  width: min(100% - 2rem, 1120px);
+  min-width: 0;
+  margin: 0 auto 4rem;
+  color: var(--slab-ink);
+}
+
+.fun-hero {
+  max-width: none;
+  padding-top: 0.45rem;
+  padding-bottom: 1.25rem;
+}
+
+.fun-hero h1 {
+  margin: 0 0 0.6rem;
+  font-family: var(--slab-display);
+  font-size: clamp(2rem, 4.4vw, 3rem);
+  font-weight: 650;
+  line-height: 1.02;
+}
+
+.fun-hero p:not(.slab-page-kicker) {
+  margin: 0;
+  color: var(--slab-muted);
+  font-family: var(--slab-serif);
+  font-size: 1.08rem;
+  line-height: 1.68;
+}
+
+.fun-list {
+  display: grid;
+  gap: 0;
+  margin-top: 1.15rem;
+}
+
+.fun-item {
+  display: grid;
+  grid-template-columns: minmax(7rem, 9rem) minmax(0, 1fr);
+  gap: 1.2rem;
+  align-items: start;
+  padding: 0 0 1.45rem;
+  margin-bottom: 1.45rem;
+  border-bottom: 1px solid var(--slab-line);
+}
+
+.fun-item__label {
+  padding-top: 0.14rem;
+  color: var(--slab-muted);
+  font-family: var(--slab-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.fun-item__body {
+  min-width: 0;
+}
+
+.fun-item h2 {
+  margin: 0 0 0.35rem;
+  padding-bottom: 0;
+  border-bottom: 0;
+  font-family: var(--slab-serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.32;
+}
+
+.fun-item h2 a {
+  color: var(--slab-ink);
+  text-decoration: none;
+}
+
+.fun-item h2 a:hover,
+.fun-item h2 a:focus {
+  color: var(--slab-clay);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.fun-item__description {
+  margin: 0;
+  max-width: 44rem;
+  color: var(--slab-muted);
+  font-family: var(--slab-display);
+  font-size: 0.84rem;
+  line-height: 1.62;
+}
+
+.fun-item__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.7rem;
+}
+
+.fun-item__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.35rem;
+  padding: 0.1rem 0.42rem;
+  border: 1px solid color-mix(in srgb, var(--slab-muted) 20%, transparent);
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--slab-lead-bg) 60%, transparent);
+  color: var(--slab-ink);
+  font-family: var(--slab-display);
+  font-size: 0.64rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.fun-item__links a:hover,
+.fun-item__links a:focus {
+  border-color: color-mix(in srgb, var(--slab-clay) 44%, transparent);
+  color: var(--slab-clay);
+}
+
 .slab-index__icon--home img {
   filter: contrast(1.15) drop-shadow(0.25px 0 0 rgba(0, 0, 0, 0.55)) drop-shadow(-0.25px 0 0 rgba(0, 0, 0, 0.55));
 }
@@ -2896,14 +3035,16 @@ body.slab-publications-page {
 body.slab-publications-page::before,
 body.slab-group-page::before,
 body.slab-teaching-page::before,
-body.slab-talks-page::before {
+body.slab-talks-page::before,
+body.slab-fun-page::before {
   display: none;
 }
 
 .slab-publications-page #main,
 .slab-group-page #main,
 .slab-teaching-page #main,
-.slab-talks-page #main {
+.slab-talks-page #main,
+.slab-fun-page #main {
   padding-top: 0;
   padding-right: 0;
   padding-left: 0;
@@ -2916,7 +3057,9 @@ body.slab-talks-page::before {
 .slab-teaching-page .page__inner-wrap,
 .slab-teaching-page .page__content,
 .slab-talks-page .page__inner-wrap,
-.slab-talks-page .page__content {
+.slab-talks-page .page__content,
+.slab-fun-page .page__inner-wrap,
+.slab-fun-page .page__content {
   margin-top: 0;
   padding-top: 0;
 }
@@ -2924,14 +3067,16 @@ body.slab-talks-page::before {
 .slab-publications-page .page__meta,
 .slab-group-page .page__meta,
 .slab-teaching-page .page__meta,
-.slab-talks-page .page__meta {
+.slab-talks-page .page__meta,
+.slab-fun-page .page__meta {
   display: none;
 }
 
 .slab-publications-page .page__footer,
 .slab-group-page .page__footer,
 .slab-teaching-page .page__footer,
-.slab-talks-page .page__footer {
+.slab-talks-page .page__footer,
+.slab-fun-page .page__footer {
   display: block;
   margin-top: 0;
   background: transparent;
@@ -2941,7 +3086,8 @@ body.slab-talks-page::before {
 .slab-publications-page .page__footer footer,
 .slab-group-page .page__footer footer,
 .slab-teaching-page .page__footer footer,
-.slab-talks-page .page__footer footer {
+.slab-talks-page .page__footer footer,
+.slab-fun-page .page__footer footer {
   margin-top: 0;
   padding: 0.9rem 1rem 1.2rem;
 }
@@ -2949,7 +3095,8 @@ body.slab-talks-page::before {
 .slab-publications-page .goodreads-quote-wrap,
 .slab-group-page .goodreads-quote-wrap,
 .slab-teaching-page .goodreads-quote-wrap,
-.slab-talks-page .goodreads-quote-wrap {
+.slab-talks-page .goodreads-quote-wrap,
+.slab-fun-page .goodreads-quote-wrap {
   width: min(100% - 2rem, 640px);
   margin: 0 auto;
 }
@@ -2962,7 +3109,8 @@ body.slab-talks-page::before {
   .slab-publications,
   .slab-group,
   .slab-teaching,
-  .slab-talks {
+  .slab-talks,
+  .slab-fun {
     width: 100%;
     height: auto;
     grid-template-columns: minmax(0, 1fr);
@@ -3019,6 +3167,10 @@ body.slab-talks-page::before {
     height: auto;
   }
 
+  .fun-workspace {
+    width: min(100% - 2rem, 760px);
+  }
+
   .group-hero {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.4rem;
@@ -3033,7 +3185,8 @@ body.slab-talks-page::before {
   .group-alumni-list div,
   .teaching-section-heading,
   .teaching-course,
-  .talk-year {
+  .talk-year,
+  .fun-item {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.35rem;
   }
@@ -3067,8 +3220,9 @@ body.slab-talks-page::before {
   .slab-publications .slab-index,
   .slab-group .slab-index,
   .slab-teaching .slab-index,
-  .slab-talks .slab-index {
-    width: min(100% - 1rem, 320px);
+  .slab-talks .slab-index,
+  .slab-fun .slab-index {
+    width: min(100% - 1rem, 360px);
     flex-wrap: nowrap;
     justify-content: center;
     gap: clamp(0.65rem, 4vw, 1.2rem);
@@ -3081,7 +3235,8 @@ body.slab-talks-page::before {
   .slab-publications .slab-index a,
   .slab-group .slab-index a,
   .slab-teaching .slab-index a,
-  .slab-talks .slab-index a {
+  .slab-talks .slab-index a,
+  .slab-fun .slab-index a {
     flex: 0 0 auto;
     min-width: 0;
     padding-right: 0.25rem;
@@ -3091,7 +3246,8 @@ body.slab-talks-page::before {
   .slab-publications .slab-index__icon,
   .slab-group .slab-index__icon,
   .slab-teaching .slab-index__icon,
-  .slab-talks .slab-index__icon {
+  .slab-talks .slab-index__icon,
+  .slab-fun .slab-index__icon {
     width: 1.4rem;
     height: 1.4rem;
   }
@@ -3099,7 +3255,8 @@ body.slab-talks-page::before {
   .slab-publications .slab-index::-webkit-scrollbar,
   .slab-group .slab-index::-webkit-scrollbar,
   .slab-teaching .slab-index::-webkit-scrollbar,
-  .slab-talks .slab-index::-webkit-scrollbar {
+  .slab-talks .slab-index::-webkit-scrollbar,
+  .slab-fun .slab-index::-webkit-scrollbar {
     display: none;
   }
 
@@ -3226,7 +3383,8 @@ body.slab-talks-page::before {
   }
 
   .pub-item__title,
-  .talk-item h3 {
+  .talk-item h3,
+  .fun-item h2 {
     font-size: 0.98rem;
   }
 
@@ -3244,7 +3402,8 @@ body.slab-talks-page::before {
 .slab-publications .slab-rail,
 .slab-group .slab-rail,
 .slab-teaching .slab-rail,
-.slab-talks .slab-rail {
+.slab-talks .slab-rail,
+.slab-fun .slab-rail {
   position: sticky;
   top: 0;
   z-index: 30;

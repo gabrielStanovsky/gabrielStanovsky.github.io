@@ -16,6 +16,9 @@ nav:
   talks:
     scale: 92
     y_offset: 0
+  fun:
+    scale: 82
+    y_offset: -1
   schedule:
     scale: 130
     y_offset: 2

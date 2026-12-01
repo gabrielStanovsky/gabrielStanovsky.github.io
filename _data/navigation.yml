@@ -10,3 +10,5 @@ main:
     url: teaching
   - title: "Talks"
     url: talks
+  - title: "Fun"
+    url: fun

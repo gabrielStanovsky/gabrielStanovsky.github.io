@@ -30,6 +30,10 @@ sitemap: false
         <span class="slab-index__icon slab-index__icon--talks"><img src="/logos/talk-logo.svg" alt="" aria-hidden="true"></span>
         <strong>Talks</strong>
       </a>
+      <a href="/fun/" aria-label="Fun" data-label="Fun">
+        <span class="slab-index__icon slab-index__icon--fun"><img src="/logos/fun-logo.png" alt="" aria-hidden="true"></span>
+        <strong>Fun</strong>
+      </a>
     </nav>
   </aside>
 
