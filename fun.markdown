@@ -57,7 +57,7 @@ author_profile: false
         </div>
       </article>
 
-      <article class="fun-item" data-old-added="2026-11-25">
+      <article class="fun-item fun-item--modern-only" data-old-added="2026-11-25">
         <div class="fun-item__label">1996</div>
         <div class="fun-item__body">
           <h2><a href="/?theme=old">The 1996 Theme</a></h2>
@@ -66,6 +66,19 @@ author_profile: false
           </p>
           <div class="fun-item__links" aria-label="1996 Theme links">
             <a href="/?theme=old">visit 1996</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="fun-item fun-item--old-only" data-old-added="2026-11-25">
+        <div class="fun-item__label">NOW</div>
+        <div class="fun-item__body">
+          <h2><a href="/fun/?theme=paper">The &ldquo;1996 Theme&rdquo;</a></h2>
+          <p class="fun-item__description">
+            Wait&mdash;what do you mean &ldquo;1996 theme&rdquo;? This is just a cutting-edge HTML 3.2 homepage: scrolling marquee, Bach MIDI, blinking NEW! GIFs, and not a rounded corner in sight. (If you're visiting from the future, you can return to the suspiciously flat 2026 version.)
+          </p>
+          <div class="fun-item__links" aria-label="Return to 2026 theme links">
+            <a href="/fun/?theme=paper">return to 2026</a>
           </div>
         </div>
       </article>

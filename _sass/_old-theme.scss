@@ -1243,8 +1243,17 @@ html[data-slab-theme="old"] .fun-item {
   background: #ffffff;
 }
 
-html[data-slab-theme="old"] .fun-item:nth-child(even) {
+html[data-slab-theme="old"] .fun-item:nth-child(even),
+html[data-slab-theme="old"] .fun-item--old-only {
   background: #fffff2;
+}
+
+html[data-slab-theme="old"] .fun-item--modern-only {
+  display: none;
+}
+
+html[data-slab-theme="old"] .fun-item--old-only {
+  display: grid;
 }
 
 html[data-slab-theme="old"] .fun-item__label {
